@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="ecoGrad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="8" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded squircle -->
+  <rect width="32" height="32" rx="8" fill="url(#ecoGrad)"/>
+  
+  <!-- Outer orbital pulse ring -->
+  <circle cx="16" cy="16" r="11" stroke="#A7F3D0" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+  
+  <!-- Sleek stylized Eco Leaf Emblem -->
+  <path d="M16 6C11 6 8 10 8 15C8 20.5 13 23 16 26C19 23 24 20.5 24 15C24 10 21 6 16 6Z" fill="#FFFFFF" fill-opacity="0.15"/>
+  <path d="M16 8C12.5 8 10 11.2 10 15C10 19.5 13.8 21.8 16 24C18.2 21.8 22 19.5 22 15C22 11.2 19.5 8 16 8Z" fill="#FFFFFF"/>
+  <path d="M16 11V21C16 21 13 18.5 13 15C13 12.5 14.5 11.5 16 11Z" fill="#10B981"/>
+  
+  <!-- Tracking coordinate dot -->
+  <circle cx="21" cy="11" r="2.5" fill="#FBBF24"/>
+  <circle cx="21" cy="11" r="1" fill="#FFFFFF"/>
+</svg>

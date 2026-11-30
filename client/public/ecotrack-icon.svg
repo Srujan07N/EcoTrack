@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="iconEmblemGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="40" height="40" rx="10" fill="url(#iconEmblemGrad)"/>
+  <circle cx="24" cy="24" r="14" stroke="#A7F3D0" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+  <path d="M24 12C19.5 12 16.5 15.5 16.5 20C16.5 25.5 21 28.5 24 32C27 28.5 31.5 25.5 31.5 20C31.5 15.5 28.5 12 24 12Z" fill="#FFFFFF"/>
+  <path d="M24 16V28C24 28 20.5 24.5 20.5 20C20.5 17 22 16.5 24 16Z" fill="#10B981"/>
+  <circle cx="31" cy="15" r="3" fill="#FBBF24"/>
+  <circle cx="31" cy="15" r="1.2" fill="#FFFFFF"/>
+</svg>
